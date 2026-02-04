@@ -1,0 +1,11 @@
+26-02-01 02:02:04.430 [http-nio-8888-exec-10] INFO  c.T.controller.UserController - GET /Buses 
+26-02-01 02:02:04.453 [http-nio-8888-exec-7] INFO  c.T.controller.UserController - GET /Buses 
+26-02-01 02:02:06.587 [http-nio-8888-exec-9] INFO  c.T.controller.UserController - GET /Hotels 
+26-02-01 02:02:11.426 [http-nio-8888-exec-4] INFO  c.T.controller.AdminController - DELETE /deleteHotel/26 
+26-02-01 02:02:11.428 [http-nio-8888-exec-4] INFO  com.Travellgo.service.AdminServices - AdminServices.deleteHotel id=26 
+26-02-01 02:02:11.431 [http-nio-8888-exec-4] INFO  com.Travellgo.service.AdminServices - Deleted hotel id=26 
+26-02-01 02:02:11.601 [http-nio-8888-exec-2] INFO  c.T.controller.UserController - GET /Hotels 
+26-02-01 02:02:14.270 [http-nio-8888-exec-1] INFO  c.T.controller.UserController - GET /Buses 
+26-02-01 02:02:52.978 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default' 
+26-02-01 02:02:53.004 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated... 
+26-02-01 02:02:53.045 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed. 
